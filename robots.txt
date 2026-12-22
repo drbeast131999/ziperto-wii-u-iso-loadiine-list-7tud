@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://drbeast131999.github.io/ziperto-wii-u-iso-loadiine-list-7tud/sitemap.xml
